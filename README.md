@@ -1,7 +1,5 @@
 # 3-Channel EEG Signal Acquisition Front End
 
-**Analog Electronics · Signal Conditioning · Hardware Implementation · Simulation**
-
 A multi-stage EEG signal acquisition front end designed to capture, amplify, filter, and observe low-amplitude EEG signals. The system combines an instrumentation amplifier, Sallen-Key filters, a 50 Hz notch filter, and a final gain stage to achieve an overall voltage gain of approximately **50,000**.
 
 ---
